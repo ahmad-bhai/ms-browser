@@ -1,2 +1,0 @@
-{ "name": "ms-browser", "version": "1.0.0", "private": true,
-  "scripts": { "proxy": "node server/proxy.js" }, "engines": { "node": ">=18" } }
