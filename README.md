@@ -17,6 +17,9 @@ Check your host's terms first. With Node 18+:
 Put it behind HTTPS (for example Caddy: `caddy reverse-proxy --from proxy.yourdomain.com --to :8787`).
 Windows PowerShell: set `$env:PROXY_PASSWORD` first.
 
+## Proxy is optional
+The Proxy ON/OFF button is OFF by default. OFF loads sites directly (no server needed), but many sites block embedding, and extensions, userscripts and zoom do not apply.
+
 ## 3. Connect
 MS Browser -> menu -> Settings -> enter proxy address and password -> Connect.
 
